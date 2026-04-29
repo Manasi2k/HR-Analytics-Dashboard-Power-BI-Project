@@ -48,7 +48,7 @@ This project is based on a real-world case study from Codebasics.
 
 * `HRAnalytics.pbix` → Power BI file
 * `Attendance-Sheet-2022-2023.xlsx` → Raw data
-* `Dashboardscreenshot` → Preview
+* `Dashboardscreenshot.png` → Preview
 
 ---
 
