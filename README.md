@@ -46,7 +46,7 @@ This project is based on a real-world case study from Codebasics.
 
 ## 📁 Files Included
 
-* `HR_Analytics_Dashboard.pbix` → Power BI file
+* `HRAnalytics.pbix` → Power BI file
 * `Dataset.xlsx` → Raw data
 * `Dashboard_Screenshot.png` → Preview
 
