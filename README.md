@@ -24,15 +24,15 @@ This project is based on a real-world case study from Codebasics.
 
 🛠 Tools & Technologies
 
-* Power BI (DAX, Data Modeling, Visualization)
-* Excel (Data Cleaning)
+- Power BI (DAX, Data Modeling, Visualization)
+- Excel (Data Cleaning, Pivot Tables)
 
 🧠 Key Learnings
 
-* Writing DAX measures using CALCULATE, SUMX, SWITCH
-* Handling real-world HR datasets
-* Avoiding calculation errors (e.g., >100% percentages)
-* Designing user-friendly dashboards
+- Writing DAX measures using CALCULATE, SUMX, SWITCH
+- Performing data pivoting using Excel Pivot Tables
+- Handling real-world HR datasets
+- Designing user-friendly dashboards
 
 📁 Files Included
 
